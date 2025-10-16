@@ -1,5 +1,5 @@
 # Menu
-<space>
+space bar
 
 # Normal mode
 |Key Map|Action
