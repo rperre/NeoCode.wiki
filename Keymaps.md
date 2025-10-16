@@ -14,4 +14,4 @@
 ## Text Objects
 |Key Map|Action
 |-|-|
-|ci"|Left
+|ci"|Replace text inside the next " block
