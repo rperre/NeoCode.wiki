@@ -1,3 +1,17 @@
-|Key Map|Action|Description 
-|-|-|-|
-|space bar|Leader Key|Menu Key
+# Menu
+<space>
+
+# Normal mode
+|Key Map|Action
+|-|-|
+|h|Left
+
+# Insert mode
+|Key Map|Action
+|-|-|
+|i|Insert mode
+
+## Text Objects
+|Key Map|Action
+|-|-|
+|ci"|Left
